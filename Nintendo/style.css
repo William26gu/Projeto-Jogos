@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+
+}
+
+html,
+body {
+    background: linear-gradient(#E60012, #B71C1C);
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+
+
+.titulo {
+    font-size: 14px;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    width: 100vw;
+    min-height: 180px;
+    background: url("ChatGPT\ Image\ 29\ de\ set.\ de\ 2025\,\ 17_08_51.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+    color: #FFD200;
+    text-shadow:
+        2px 2px 6px #000,
+        -2px -2px 6px #000;
+    font-weight: bold;
+    border-radius: 10px;
+   
+}
+
+.titulo h1 {
+    margin: 0;
+}
+
+
+.corpo {
+    font-size: 18px;
+    color: black;
+    width: 70%;
+    margin: 0 auto;
+    text-align: center - justify;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E0E0E0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 15px #FF0000;
+    transition: 0.2s ease-in-out;
+
+}
+
+.corpo ul {
+    text-align: left;
+    font-size: 20px;
+    color: #E60012;
+}
+
+.link {
+
+    text-align: center
+}
+
+
+img {
+
+    border: 4px solid #FF0000;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #FF0000;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #FF0000;
+}
+
+.centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 83vh;
+    width: 65vw;
+}
+
+.centro_ex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 65vw;
+}
+
+.centro_cl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 65vw;
+}
+
+.centro_ex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 65vw;
+}
+
+.centro_mt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 55vh;
+    width: 65vw;
+}
+
+.centro_dk {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 65vw;
+}
+
+.centro_zd {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 53vh;
+    width: 65vw;
+}
+
+.centro_sm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 53vh;
+    width: 65vw;
+}
+
+.centro_mm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 77vh;
+    width: 65vw;
+}
+
+.centro_cnt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 65vw;
+}
+
+
+.footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.footer .tt h2 {
+    color: #FF0000;
+    margin-bottom: 10px;
+}
+
+.footer .contato p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+
+
+
+.tt {
+    text-align: left;
+
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Press Start 2P', cursive;
+}
+
+.subtt {
+
+    font-size: 10px;
+}
+
+.link a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #E60012;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #FF0000;
+    transition: 0.2s ease-in-out;
+}
+
+.link a :hover {
+    background: #FFD700;
+    color: black;
+    box-shadow: 0 4px 0 #b39700;
+    transform: translateY(-2px)
+}
+
