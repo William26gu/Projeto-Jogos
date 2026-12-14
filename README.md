@@ -57,10 +57,11 @@ Desenvolvido com dedicação e aprendizado contínuo. 🚀
 ## 📸 Prévia do projeto
 
 ### 🏠 Página inicial
-![Página inicial](assets/IMG-20261213-WA0058.jpg)
+![Página inicial](assets/IMG-20261213-WA0059.jpg)
 
 ### 🎮 Seção de jogos
-![Seção de jogos](assets/IMG-20261213-WA0059.jpg)
+![Seção de jogos](assets/IMG-20261213-WA0058.jpg)
+
 
 ### 🕹️ Parte final do site
 ![Parte final](assets/IMG-20261213-WA0061.jpg)
